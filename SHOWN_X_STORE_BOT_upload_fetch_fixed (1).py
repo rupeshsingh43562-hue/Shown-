@@ -57,12 +57,12 @@ from telegram.ext import (
 # ============================================================
 APP_NAME = "Sʜᴏᴡɴ ꭙ Fɪʟᴇ Sᴛᴏʀᴇ"
 # Never keep a live Telegram token in source code. Set BOT_TOKEN in the host environment.
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "PASTE_YOUR_NEW_BOT_TOKEN_HERE").strip()
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9060308096:AAFN789sz0Hx2WnWRa3EDTqGw4qEa3QkdZ8").strip()
 # The main process passes its token to clone subprocesses for fail-closed
 # detection. A different BOT_TOKEN plus MAIN_BOT_TOKEN means this is a clone.
 MAIN_BOT_TOKEN = os.environ.get("MAIN_BOT_TOKEN", "").strip()
 _IS_CLONE_PROCESS = bool(MAIN_BOT_TOKEN and BOT_TOKEN and BOT_TOKEN != MAIN_BOT_TOKEN)
-OWNER_USERNAME = "@WhoisShown"  # Owner handle (for reference)
+OWNER_USERNAME = "@ShownOfficial"  # Owner handle (for reference)
 OWNER_ID = 8695946179  # Numeric Telegram user ID
 SQLITE_DB_PATH = os.environ.get("SQLITE_DB_PATH", "bot.db").strip() or "bot.db"
 # Set by the main process for clone subprocesses so they can validate isolation
