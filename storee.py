@@ -58,9 +58,9 @@ from telegram.ext import (
 # ============================================================
 # EASY CONFIGURATION — edit these values directly, no .env needed
 # ============================================================
-APP_NAME = "ShownXStore Bot"
-BOT_TOKEN = os.environ.get('BOT_TOKEN', '').strip()  # Set with: export BOT_TOKEN='YOUR_NEW_BOT_TOKEN'
-OWNER_USERNAME = "@WhoisShown"  # Owner handle (for reference)
+APP_NAME = "Sʜᴏᴡɴ ꭙ Fɪʟᴇ Sᴛᴏʀᴇ"
+BOT_TOKEN = os.environ.get('BOT_TOKEN', '9060308096:AAFfViC8SBLwv-mY8ABNpDHx3SS6hhNMx5o').strip()  # Set with: export BOT_TOKEN='YOUR_NEW_BOT_TOKEN'
+OWNER_USERNAME = "@ShownOfficial"  # Owner handle (for reference)
 OWNER_ID = 8695946179  # Numeric Telegram user ID
 SQLITE_DB_PATH = os.environ.get("SQLITE_DB_PATH", "bot.db").strip() or "bot.db"
 # Set by the main process for clone subprocesses so they can validate isolation
